@@ -1,0 +1,2 @@
+model,baseline,n_test_catalysts,model RMSE,baseline RMSE,RMSE reduction,RMSE reduction 95% CI low,RMSE reduction 95% CI high,catalysts where model is better,Wilcoxon statistic,Wilcoxon p-value (one-sided),significant at alpha
+Random Forest (tuned),Naive: mean per temperature,29,0.014146972710317592,0.038537369509553394,0.6329024816597675,0.49180109044447007,0.7691659178876109,0.9310344827586207,16.0,3.1478703022003174e-07,True

@@ -1,0 +1,106 @@
+slice,level,model,n,MAE
+Temperature Set (°C),225.0,Naive: global mean,22,0.0341598152793596
+Temperature Set (°C),225.0,Naive: mean per temperature,22,0.013838917398365846
+Temperature Set (°C),225.0,Ridge,22,0.015410500819231752
+Temperature Set (°C),225.0,Random Forest,22,0.0063448247035114945
+Temperature Set (°C),225.0,Gradient Boosting (HGB),22,0.006972323226081228
+Temperature Set (°C),225.0,Random Forest (tuned),22,0.006355992990517467
+Temperature Set (°C),225.0,Gradient Boosting (tuned),22,0.006938533630640674
+Temperature Set (°C),250.0,Naive: global mean,29,0.03138414792429765
+Temperature Set (°C),250.0,Naive: mean per temperature,29,0.028179225170131016
+Temperature Set (°C),250.0,Ridge,29,0.009849529677726607
+Temperature Set (°C),250.0,Random Forest,29,0.006196116146963991
+Temperature Set (°C),250.0,Gradient Boosting (HGB),29,0.00859641043619756
+Temperature Set (°C),250.0,Random Forest (tuned),29,0.006049226449617417
+Temperature Set (°C),250.0,Gradient Boosting (tuned),29,0.00886609147865327
+Temperature Set (°C),275.0,Naive: global mean,29,0.03807038752400885
+Temperature Set (°C),275.0,Naive: mean per temperature,29,0.039643396443887494
+Temperature Set (°C),275.0,Ridge,29,0.012909996257046651
+Temperature Set (°C),275.0,Random Forest,29,0.010837073913357479
+Temperature Set (°C),275.0,Gradient Boosting (HGB),29,0.012203927470113524
+Temperature Set (°C),275.0,Random Forest (tuned),29,0.010441603185696346
+Temperature Set (°C),275.0,Gradient Boosting (tuned),29,0.013454497601109672
+Temperature Set (°C),300.0,Naive: global mean,28,0.04587110383751776
+Temperature Set (°C),300.0,Naive: mean per temperature,28,0.0441960592848556
+Temperature Set (°C),300.0,Ridge,28,0.01533566662263929
+Temperature Set (°C),300.0,Random Forest,28,0.013571315290548962
+Temperature Set (°C),300.0,Gradient Boosting (HGB),28,0.013945170946866606
+Temperature Set (°C),300.0,Random Forest (tuned),28,0.013628013575778886
+Temperature Set (°C),300.0,Gradient Boosting (tuned),28,0.01471310620322753
+Support,Al2O3,Naive: global mean,8,0.04871095268695503
+Support,Al2O3,Naive: mean per temperature,8,0.04783872599266848
+Support,Al2O3,Ridge,8,0.013959468450126897
+Support,Al2O3,Random Forest,8,0.004140039730871501
+Support,Al2O3,Gradient Boosting (HGB),8,0.0031921864838196957
+Support,Al2O3,Random Forest (tuned),8,0.005712114439775656
+Support,Al2O3,Gradient Boosting (tuned),8,0.0017697419829159847
+Support,SiO2,Naive: global mean,4,0.04933603109742152
+Support,SiO2,Naive: mean per temperature,4,0.04846380440313497
+Support,SiO2,Ridge,4,0.028136611582053668
+Support,SiO2,Random Forest,4,0.05002895907923245
+Support,SiO2,Gradient Boosting (HGB),4,0.056894468940201844
+Support,SiO2,Random Forest (tuned),4,0.041722233288798684
+Support,SiO2,Gradient Boosting (tuned),4,0.052483794129551564
+Support,ZrO2,Naive: global mean,96,0.036073506517833025
+Support,ZrO2,Naive: mean per temperature,96,0.030544133791590145
+Support,ZrO2,Ridge,96,0.012544101475377016
+Support,ZrO2,Random Forest,96,0.0081282221791463
+Support,ZrO2,Gradient Boosting (HGB),96,0.009311982595184462
+Support,ZrO2,Random Forest (tuned),96,0.008198587881915543
+Support,ZrO2,Gradient Boosting (tuned),96,0.010289777963500592
+qc_pass,False,Naive: global mean,23,0.04118710374609462
+qc_pass,False,Naive: mean per temperature,23,0.02854397507801427
+qc_pass,False,Ridge,23,0.010671069639309406
+qc_pass,False,Random Forest,23,0.009210228455948776
+qc_pass,False,Gradient Boosting (HGB),23,0.010424643733393189
+qc_pass,False,Random Forest (tuned),23,0.007650310633372295
+qc_pass,False,Gradient Boosting (tuned),23,0.010104819244290172
+qc_pass,True,Naive: global mean,85,0.03650335276984848
+qc_pass,True,Naive: mean per temperature,85,0.03355635815002604
+qc_pass,True,Ridge,85,0.013917898045427137
+qc_pass,True,Random Forest,85,0.009431885045589703
+qc_pass,True,Gradient Boosting (HGB),85,0.010674104598835646
+qc_pass,True,Random Forest (tuned),85,0.009690507538467402
+qc_pass,True,Gradient Boosting (tuned),85,0.0115235406383402
+Generation,1,Naive: global mean,20,0.047224996227543836
+Generation,1,Naive: mean per temperature,20,0.04635276953325729
+Generation,1,Ridge,20,0.021495210987079936
+Generation,1,Random Forest,20,0.015868942917059835
+Generation,1,Gradient Boosting (HGB),20,0.017822256945570117
+Generation,1,Random Forest (tuned),20,0.014658617894068809
+Generation,1,Gradient Boosting (tuned),20,0.016812299150834837
+Generation,2,Naive: global mean,16,0.029975916932791585
+Generation,2,Naive: mean per temperature,16,0.017728020389416458
+Generation,2,Ridge,16,0.014777841685438341
+Generation,2,Random Forest,16,0.010965645802831537
+Generation,2,Gradient Boosting (HGB),16,0.01210874204798091
+Generation,2,Random Forest (tuned),16,0.012309483425789788
+Generation,2,Gradient Boosting (tuned),16,0.013017948058841405
+Generation,2_NoCost,Naive: global mean,21,0.03054761444863553
+Generation,2_NoCost,Naive: mean per temperature,21,0.03051279966193669
+Generation,2_NoCost,Ridge,21,0.011965196501015019
+Generation,2_NoCost,Random Forest,21,0.012637392882223653
+Generation,2_NoCost,Gradient Boosting (HGB),21,0.012987402930505723
+Generation,2_NoCost,Random Forest (tuned),21,0.011655462599496721
+Generation,2_NoCost,Gradient Boosting (tuned),21,0.012942333916856338
+Generation,3,Naive: global mean,16,0.04889375443633192
+Generation,3,Naive: mean per temperature,16,0.048021527742045364
+Generation,3,Ridge,16,0.0100791179198395
+Generation,3,Random Forest,16,0.002420106413107864
+Generation,3,Gradient Boosting (HGB),16,0.0024144325721137364
+Generation,3,Random Forest (tuned),16,0.0027757349258678474
+Generation,3,Gradient Boosting (tuned),16,0.006481167775072207
+Generation,4,Naive: global mean,12,0.041214907191966244
+Generation,4,Naive: mean per temperature,12,0.033984848390591474
+Generation,4,Ridge,12,0.009152608276199918
+Generation,4,Random Forest,12,0.004551565975640841
+Generation,4,Gradient Boosting (HGB),12,0.00857208842259528
+Generation,4,Random Forest (tuned),12,0.004870411172462214
+Generation,4,Gradient Boosting (tuned),12,0.009650971376555805
+Generation,5,Naive: global mean,23,0.03076499632241318
+Generation,5,Naive: mean per temperature,23,0.020920292834358208
+Generation,5,Ridge,23,0.010423475491463677
+Generation,5,Random Forest,23,0.007043067275275331
+Generation,5,Gradient Boosting (HGB),23,0.007941271361930137
+Generation,5,Random Forest (tuned),23,0.007039338485670261
+Generation,5,Gradient Boosting (tuned),23,0.0076556213802445065

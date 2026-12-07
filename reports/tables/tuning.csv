@@ -1,0 +1,3 @@
+model,best CV RMSE,best params
+Random Forest (tuned),0.0151030150247051,"{""n_estimators"": 500, ""min_samples_leaf"": 1, ""max_features"": 0.3, ""max_depth"": 16}"
+Gradient Boosting (tuned),0.015913272514608758,"{""min_samples_leaf"": 16, ""max_leaf_nodes"": 31, ""max_iter"": 800, ""learning_rate"": 0.05, ""l2_regularization"": 3.0}"

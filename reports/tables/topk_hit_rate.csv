@@ -1,0 +1,8 @@
+model,k,hit_rate
+Naive: global mean,22,0.0
+Naive: mean per temperature,22,0.4090909090909091
+Ridge,22,0.9090909090909091
+Random Forest,22,0.8636363636363636
+Gradient Boosting (HGB),22,0.8636363636363636
+Random Forest (tuned),22,0.8181818181818182
+Gradient Boosting (tuned),22,0.8636363636363636

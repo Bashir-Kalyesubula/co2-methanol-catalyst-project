@@ -1,0 +1,10 @@
+check,value
+run rows,545
+unique catalysts (barcodes),143
+rows per catalyst (min/max),3/4
+temperatures (°C),"225, 250, 275, 300"
+catalysts missing reported cost,23
+catalysts missing Merit,23
+rows failing selectivity-sum QC,61
+rows failing carbon-balance QC,15
+rows with zero MeOH,60

@@ -1,0 +1,38 @@
+{
+  "target": "MeOH Formation Rate [mol/(h*gMetal)]",
+  "best_model": "Random Forest (tuned)",
+  "n_rows": 545,
+  "n_catalysts": 143,
+  "n_features": 31,
+  "dropped_zero_variance": [
+    "liquid_dispense_dev_mL"
+  ],
+  "n_train_catalysts": 114,
+  "n_test_catalysts": 29,
+  "tos_temperature_corr": 0.9413529832112978,
+  "cost_model": {
+    "fit_generations": [
+      "1",
+      "3",
+      "4",
+      "5"
+    ],
+    "fit_n_catalysts": 96,
+    "fit_r2": 0.9997438927718106,
+    "implied_price_per_wt_pct": {
+      "Fe Loading [wt%]": -10.4,
+      "In Loading [wt%]": 1556.4,
+      "Ce Loading [wt%]": 43.5,
+      "Co Loading [wt%]": 164.2,
+      "Cu Loading [wt%]": 43.5,
+      "Zn Loading [wt%]": 9.3,
+      "K Loading [wt%]": 81.6,
+      "support_ZrO2": -19.9,
+      "support_Al2O3": -4.3,
+      "support_TiO2": -20.3,
+      "support_SiO2": 44.5
+    },
+    "gen2_r2_vs_model": -0.5715582922830933,
+    "n_catalysts_imputed": 23
+  }
+}

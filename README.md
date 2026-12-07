@@ -1,6 +1,6 @@
 # Predicting Methanol Productivity of CO₂-Hydrogenation Catalysts with Machine Learning
 
-**[▶ Live Streamlit app](** · **)**
+**[▶ Live Streamlit app](**  https://co2-methanol-catalyst-project-4zrsprs4uq63nyu23fsvxo.streamlit.app/)**
 
 ## Executive summary
 
